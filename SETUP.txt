@@ -1,0 +1,21 @@
+AKG HOST - SETUP
+1. my.telegram.org se API_ID, API_HASH lein. @BotFather se BOT_TOKEN lein.
+2. Private channel banayein, bot ko Admin banayein (Post + Delete messages ON).
+   Channel ID (-100...) BIN_CHANNEL hai.
+3. Ye saari files GitHub ke PRIVATE repo mein upload karein.
+4. Render.com: New > Web Service > repo > Docker > Free.
+5. Environment variables:
+   API_ID, API_HASH, BOT_TOKEN, BIN_CHANNEL
+   ADMIN_PASSWORD  (lamba password, website login ke liye)
+   SECRET_KEY      (koi bhi lambi random string)
+   BASE_URL        (Render par khali chhod sakte hain, apne aap mil jata hai)
+   ALLOWED_USERS   (aapki Telegram ID; khali ho to bot kisi ki file nahi leta,
+                    bot ko message karke apni ID dekh sakte hain)
+6. BASE_URL kholein, password se login karein, file upload karein.
+
+LIMITS
+- Ek file 2 GB tak.
+- Upload ke waqt server par file jitni temporary disk chahiye.
+- Render free ka bandwidth bahut kam hai aur server so jata hai;
+  asli use ke liye VPS (jaise Oracle Cloud) lein.
+- Sirf apni ya permission wali files upload karein.
